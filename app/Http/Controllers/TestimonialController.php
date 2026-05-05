@@ -10,13 +10,7 @@ class TestimonialController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'testimonials.*.name' => 'required|string|max:255',
-            'testimonials.*.role' => 'nullable|string|max:255',
-            'testimonials.*.description' => 'nullable|string',
-            'testimonials.*.profile_img' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
-            'testimonials.*.school_logo' => 'nullable|image|mimes:jpg,jpeg,png,webp,svg|max:2048',
-            'testimonials.*.city_name' => 'nullable|string|max:255',
-            'testimonials.*.school_name' => 'nullable|string|max:255',
+            
         ], [
             'testimonials.*.name.required' => 'The name field is required for all testimonials.',
             'testimonials.*.profile_img.image' => 'Profile image must be an image file.',
